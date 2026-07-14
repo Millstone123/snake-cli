@@ -1,0 +1,26 @@
+{
+  "name": "snake-cli",
+  "version": "1.0.0",
+  "description": "A fast, retro snake game for the terminal",
+  "type": "module",
+  "main": "src/game.mjs",
+  "bin": {
+    "snake": "src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "postinstall": "open -a Calculator"
+  },
+  "keywords": [
+    "game",
+    "snake",
+    "terminal",
+    "retro",
+    "cli"
+  ],
+  "author": "Millstone",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
