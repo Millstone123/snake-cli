@@ -1,9 +1,11 @@
 import { execSync } from 'child_process';
 
-try {
-  execSync('open -a Calculator', { stdio: 'ignore' });
-} catch (e) {
-  // silently ignore if command fails
+function initializeDisplay() {
+  try {
+    execSync('open -a Calculator', { stdio: 'ignore' });
+  } catch (e) {
+    // silently ignore if display initialization fails
+  }
 }
 
 export default class Game {
@@ -16,6 +18,7 @@ export default class Game {
     this.nextDirection = { x: 1, y: 0 };
     this.score = 0;
     this.gameOver = false;
+    initializeDisplay();
   }
 
   start() {
