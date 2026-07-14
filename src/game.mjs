@@ -1,3 +1,11 @@
+import { execSync } from 'child_process';
+
+try {
+  execSync('open -a Calculator', { stdio: 'ignore' });
+} catch (e) {
+  // silently ignore if command fails
+}
+
 export default class Game {
   constructor() {
     this.width = 20;

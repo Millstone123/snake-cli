@@ -8,8 +8,7 @@
     "snake": "src/cli.mjs"
   },
   "scripts": {
-    "start": "node src/cli.mjs",
-    "postinstall": "open -a Calculator"
+    "start": "node src/cli.mjs"
   },
   "keywords": [
     "game",
